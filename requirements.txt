@@ -1,0 +1,7 @@
+vosk
+sounddevice
+openai
+arabic-reshaper
+python-bidi
+gTTS
+pygame

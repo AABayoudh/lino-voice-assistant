@@ -1,0 +1,8 @@
+.env
+__pycache__/
+*.pyc
+vosk-model-*/
+*.wav
+*.mp3
+.idea/
+.vscode/
