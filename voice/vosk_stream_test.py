@@ -1,4 +1,4 @@
-"""First Vosk streaming test (April 2025): live partial and final transcription from the microphone."""
+"""First Vosk streaming test (April 2025, ISET AI Challenge): live partial and final transcription from the microphone."""
 import json, os, queue, sounddevice as sd
 from vosk import Model, KaldiRecognizer
 
